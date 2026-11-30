@@ -835,6 +835,10 @@ a.card { text-decoration: none; color: inherit; cursor: pointer; }
 .footer-phone { font-family: var(--font-display); font-weight: 500; color: var(--ink-soft);
   transition: color 0.2s var(--ease); }
 .footer-phone:hover { color: var(--ink); }
+.footer-addr { margin: 6px 0 0; max-width: 28ch; font-size: .88rem; line-height: 1.5; color: var(--ink-soft); }
+.footer-map, .contact-map { font-family: var(--font-display); font-weight: 600; font-size: .9rem; color: var(--copper); text-decoration: none; }
+.footer-map:hover, .contact-map:hover { text-decoration: underline; text-underline-offset: 3px; }
+.contact-map { display: inline-block; margin-top: 12px; }
 .footer-base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
   margin-top: clamp(40px, 6vw, 64px); padding-top: 26px; border-top: 1px solid var(--line);
   color: var(--ink-faint); font-size: 0.85rem; }

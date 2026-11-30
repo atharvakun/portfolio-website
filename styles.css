@@ -1559,14 +1559,16 @@ body.lb-lock { overflow: hidden; }
 .sr-trace--reveal.is-visible .sr-trace__dot { opacity: 1; }
 .sr-trace--scroll .sr-trace__dot.is-on { opacity: 1; }
 .sr-trace-hero { position: relative; height: 170vh; background: var(--bg); }
-.sr-trace-hero__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; align-items: center; }
-.sr-trace-hero .sr-trace { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.sr-trace-hero__sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: flex; flex-direction: column; align-items: stretch; }
+/* photo band on top, copy band beneath — the loom never runs behind the text */
+.sr-trace-hero .sr-trace { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; padding-top: 8px; }
 .sr-trace-hero .sr-trace img { width: auto; max-width: 100%; max-height: 100%; height: auto; transform: scale(var(--hz, 1.22)) translateY(var(--hy, 0)); transform-origin: 50% 50%; will-change: transform; }
 .sr-trace-hero .sr-trace svg { inset: auto; width: auto; height: auto; }
-.sr-trace-hero__sticky::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.92) 70%); pointer-events: none; }
-.sr-trace-hero__copy { position: relative; z-index: 1; align-self: flex-end; padding-bottom: clamp(28px, 5vh, 56px); opacity: var(--cf, 0); transform: translateY(var(--ct, 20px)); }
+.sr-trace-hero__copy { position: relative; z-index: 1; flex: 0 0 auto; padding: 18px 0 clamp(26px, 4vh, 44px); opacity: var(--cf, 0); transform: translateY(var(--ct, 20px)); }
+
 .sr-trace-hero__copy > * { max-width: 44ch; }
-.sr-trace-hero__copy h2 { margin-top: 12px; } .sr-trace-hero__copy .prose { margin-top: 14px; background: rgba(255,255,255,.7); display: inline-block; padding: 6px 10px; border-radius: 8px; }
+.sr-trace-hero__copy h2 { margin-top: 10px; } .sr-trace-hero__copy .prose { margin-top: 12px; }
+
 
 /* ── magnifier lens ──────────────────────────────────────────────────────── */
 .sr-lens { position: relative; margin: clamp(28px, 4vw, 44px) 0 0; cursor: crosshair; }

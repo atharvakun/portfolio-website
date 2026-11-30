@@ -1008,7 +1008,7 @@ function setupShowroom() {
       const p = hero && !mobile ? clamp01(-r.top / (hero.offsetHeight - vh())) : clamp01((vh() * 0.8 - r.top) / (vh() * 0.8));
       if (hero && !mobile && !reduce) {
         img.style.setProperty("--hz", (1.22 - Math.min(p / 0.5, 1) * 0.22).toFixed(4));
-        if (copy) { copy.style.setProperty("--cf", clamp01((p - 0.25) * 3).toFixed(3)); copy.style.setProperty("--ct", ((1 - clamp01((p - 0.25) * 3)) * 20).toFixed(1) + "px"); }
+        if (copy) { const cf = clamp01((p - 0.04) * 4); copy.style.setProperty("--cf", cf.toFixed(3)); copy.style.setProperty("--ct", ((1 - cf) * 20).toFixed(1) + "px"); }
       }
       const t = reduce ? 1 : clamp01((p - 0.1) / 0.8);
       const per = 1 / main.length;

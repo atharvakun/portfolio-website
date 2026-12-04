@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/png" href="logo-mark.png" />
-    <link rel="stylesheet" href="styles.css?v=20261130c" />
+    <link rel="stylesheet" href="styles.css?v=20261204a" />
     <link rel="canonical" href="https://supplar.in/harness.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Supplar Engineering" />
@@ -178,17 +178,20 @@
             <h2>Every branch, every terminal.</h2>
           </div>
 
-          <figure class="sr-trace sr-trace--reveal sr-trace--frame reveal" aria-label="Multi-branch harness with each branch traced">
-            <img src="images/multi-branch-wiring-harness-1600.webp" alt="Multi-branch wiring harness assembly" width="1600" height="1000" loading="lazy" decoding="async" />
-            <svg viewBox="0 0 1600 1000" preserveAspectRatio="none" aria-hidden="true">
-              <path class="sr-trace__p" style="--i:0" d="M370 780 C330 700 300 600 260 540 S300 470 420 460 S540 380 560 260 S760 190 940 205 S1180 200 1290 340 S1350 420 1360 440"/>
-              <path class="sr-trace__p" style="--i:1" d="M900 250 C1000 280 1120 340 1230 420 S1270 560 1240 660"/>
-              <path class="sr-trace__p" style="--i:2" d="M300 480 C360 500 440 520 500 560 S540 620 530 640"/>
-              <circle class="sr-trace__dot" style="--i:0" cx="1360" cy="440" r="9"/>
-              <circle class="sr-trace__dot" style="--i:1" cx="1240" cy="660" r="9"/>
-              <circle class="sr-trace__dot" style="--i:2" cx="370" cy="780" r="9"/>
-            </svg>
-            <figcaption class="sr-figcap">Main trunk, sensor branch and loose terminals — each branch routed and tied to the drawing.</figcaption>
+          <figure class="sr-callouts reveal" aria-label="Multi-branch harness with each part numbered">
+            <div class="sr-callouts__stage">
+              <img src="images/multi-branch-wiring-harness-1600.webp" alt="Multi-branch wiring harness assembly" width="1600" height="1000" loading="lazy" decoding="async" />
+              <i class="sr-mark" style="--x:33%;--y:30%;--i:0" aria-hidden="true"><b>1</b></i>
+              <i class="sr-mark" style="--x:86%;--y:46%;--i:1" aria-hidden="true"><b>2</b></i>
+              <i class="sr-mark" style="--x:73%;--y:71%;--i:2" aria-hidden="true"><b>3</b></i>
+              <i class="sr-mark" style="--x:27%;--y:80%;--i:3" aria-hidden="true"><b>4</b></i>
+            </div>
+            <ol class="sr-legend sr-legend--4">
+              <li><b>1</b><span>Taped trunk</span><small>Main bundle wrapped in cloth tape</small></li>
+              <li><b>2</b><span>Main connector</span><small>Multi-way housing at the end of the trunk</small></li>
+              <li><b>3</b><span>Sensor branch</span><small>Sealed two-way connector on its own lead</small></li>
+              <li><b>4</b><span>Loose terminals</span><small>Crimped leads left un-housed, as drawn</small></li>
+            </ol>
           </figure>
 
           <div class="sr-two">
@@ -261,6 +264,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261130c"></script>
+    <script src="script.js?v=20261204a"></script>
   </body>
 </html>

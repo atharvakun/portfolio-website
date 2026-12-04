@@ -1703,6 +1703,7 @@ body.lb-lock { overflow: hidden; }
   font-family: var(--font-display); font-weight: 600; font-size: 11px; line-height: 22px; text-align: center; }
 .sr-legend span { font-family: var(--font-display); font-weight: 600; font-size: .92rem; color: var(--ink); }
 .sr-callouts__stage--sq + .sr-legend { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+.sr-legend--4 { grid-template-columns: repeat(4, 1fr); }
 .sr-legend + .sr-figcap { margin-top: 14px; }
-@media (max-width: 760px) { .sr-legend { grid-template-columns: 1fr; } .sr-mark { width: 22px; height: 22px; margin: -11px 0 0 -11px; } .sr-mark b { font-size: 11px; line-height: 22px; } }
+@media (max-width: 760px) { .sr-legend, .sr-legend--4 { grid-template-columns: 1fr; } .sr-mark { width: 22px; height: 22px; margin: -11px 0 0 -11px; } .sr-mark b { font-size: 11px; line-height: 22px; } }
 @media (prefers-reduced-motion: reduce) { .sr-mark { transform: none; transition: none; } }
